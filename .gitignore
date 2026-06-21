@@ -1,0 +1,11 @@
+# Ignore datasets, model files, and generated artifacts
+Dataset/
+model/
+testSpeech/
+*.zip
+*.pyc
+__pycache__/
+*.pkl
+*.pckl
+*.npy
+*.h5
